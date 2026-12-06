@@ -11,8 +11,10 @@
 ## Live demo
 <a href="https://g4o2.idx.tw/">https://g4o2.idx.tw/</a>
 -->
+A chat website I made in junior highschool with php and mysql.
+
 ### Made using
-<img height="40px" src="https://www.php.net/images/logos/new-php-logo.svg"><img  src="https://www.mysql.com/common/logos/powered-by-mysql-88x31-wob.png">
+<img height="40px" src="./php.svg"><img  src="./mysql.png">
 ### Frontend & Backend repos
 <a align="center" href="https://github.com/g4o2/PHP-SQL-Chat">
   <!-- <img src="https://github-readme-stats.vercel.app/api/pin/?username=g4o2&repo=PHP-SQL-Chat&theme=react&bg_color=0D1117"/> -->
@@ -24,5 +26,18 @@
   https://github.com/g4o2/g4o2-api
 </a>
 
-### Developer
-<kbd><a href="https://github.com/Maxhu787"><img height="40px" src="https://avatars.githubusercontent.com/u/103299803?v=4"/></a></kbd>
+<!-- ### Developer
+<kbd><a href="https://github.com/Maxhu787"><img height="40px" src="https://avatars.githubusercontent.com/u/103299803?v=4"/></a></kbd> -->
+
+--- 
+
+thanks to the people who helped tested it
+- PythonScratcher
+- karolxyz8
+- 1mp0ss1bl3
+- Beiop
+- NeroGizmo
+- MrAnonymous
+- Wallee
+- Elegant
+- donnerkebab1730
