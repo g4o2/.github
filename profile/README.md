@@ -26,12 +26,21 @@ A chat website I made in junior highschool with php and mysql.
   https://github.com/g4o2/g4o2-api
 </a>
 
+### WebSocket remake
+no php this time, pure javascript<br/>
+the websocket server is in the same repo as the api<br/>
+<a align="center" href="https://github.com/g4o2/g4o2-websocket">https://github.com/g4o2/g4o2-websocket</a>
+
+### WebSocket rewrite
+complete rewrite, new tech stack, including redis<br/>
+<a align="center" href="https://github.com/Maxhu787/react-redis-chat">https://github.com/Maxhu787/react-redis-chat</a>
+
 <!-- ### Developer
 <kbd><a href="https://github.com/Maxhu787"><img height="40px" src="https://avatars.githubusercontent.com/u/103299803?v=4"/></a></kbd> -->
 
 --- 
 
-thanks to the people who helped tested it
+thanks to the people who helped tested
 - PythonScratcher
 - karolxyz8
 - 1mp0ss1bl3
