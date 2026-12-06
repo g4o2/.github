@@ -41,3 +41,5 @@ thanks to the people who helped tested it
 - Wallee
 - Elegant
 - donnerkebab1730
+- Ashish
+- Quandile Dingle
